@@ -18,7 +18,7 @@
 
 Sou estudante de Engenharia de Software e estou construindo minha carreira em **desenvolvimento Backend com Java**. Meu foco é criar APIs REST com **Spring Boot**, modelar e persistir dados com **Spring Data JPA** e bancos relacionais, e escrever código limpo, testável e bem organizado em camadas.
 
-Na faculdade, modelei o banco de dados completo de um sistema de gerenciamento de hotel. Como projeto de estudos, criei o Backend do meu [Formulário de Contato](https://github.com/marllonlran/formulario-contato-faculdade): uma API REST com Spring Boot que valida e salva as mensagens em MySQL. Uso Git e GitHub no dia a dia e registro toda a minha evolução em Java no repositório [estudos-java](https://github.com/marllonlran/estudos-java).
+Na faculdade, modelei o banco de dados completo de um sistema de gerenciamento de hotel. Como projeto de estudos, criei o Backend do meu [Formulário de Contato](https://github.com/marllonlran/formulario-contato-faculdade): uma API REST com Spring Boot que valida e salva as mensagens em MySQL, com página de administração protegida por Spring Security. Uso Git e GitHub no dia a dia e registro toda a minha evolução em Java no repositório [estudos-java](https://github.com/marllonlran/estudos-java).
 
 ### 🛠️ Tecnologias
 
@@ -29,7 +29,7 @@ Na faculdade, modelei o banco de dados completo de um sistema de gerenciamento d
 | Área | Tecnologias |
 | :-- | :-- |
 | Linguagem | Java · Programação orientada a objetos (POO) |
-| Frameworks | Spring Boot · Spring Web (APIs REST) · Spring Data JPA · Hibernate · Spring Security (JWT) |
+| Frameworks | Spring Boot · Spring Web (APIs REST) · Spring Data JPA · Hibernate · Spring Security |
 | Banco de dados | SQL · MySQL · PostgreSQL · modelagem de dados (brModelo) |
 | Testes e build | JUnit · Mockito · Maven |
 | Ferramentas | Git · GitHub · Docker · Linux · IntelliJ IDEA |
@@ -39,7 +39,7 @@ Na faculdade, modelei o banco de dados completo de um sistema de gerenciamento d
 
 | Projeto | Descrição | Tecnologias |
 | :-- | :-- | :-- |
-| [Formulário de Contato](https://github.com/marllonlran/formulario-contato-faculdade) | Projeto de estudos full stack: página acessível integrada a uma API REST em Spring Boot, com validação no servidor, dados salvos em MySQL e testes automatizados · [demonstração](https://marllonlran.github.io/formulario-contato-faculdade/) | Java · Spring Boot · Spring Data JPA · MySQL · JUnit · Docker · HTML · CSS · JavaScript |
+| [Formulário de Contato](https://github.com/marllonlran/formulario-contato-faculdade) | Projeto de estudos full stack: página acessível integrada a uma API REST em Spring Boot, com validação no servidor, dados em MySQL, área administrativa com login e testes automatizados · [demonstração](https://marllonlran.github.io/formulario-contato-faculdade/) | Java · Spring Boot · Spring Security · Spring Data JPA · MySQL · JUnit · Docker · HTML · CSS · JavaScript |
 | [Estudos Java](https://github.com/marllonlran/estudos-java) | Trilha de estudos em Backend Java: fundamentos, Spring Boot, APIs REST, Spring Data JPA, testes e Docker, com anotações, exercícios e projetos | Java · Spring Boot · PostgreSQL · Maven |
 | **Banco de dados de um sistema de gerenciamento de hotel** *(acadêmico, em equipe)* | Modelagem completa: diagrama ER, esquema relacional, dicionário de dados e scripts DDL/DML | SQL · PostgreSQL · brModelo |
 
@@ -50,7 +50,8 @@ Na faculdade, modelei o banco de dados completo de um sistema de gerenciamento d
 - ☕ Java: orientação a objetos, coleções, exceções e boas práticas
 - 🌱 Spring Boot: APIs REST, arquitetura em camadas, DTOs e Bean Validation
 - 🗄️ Spring Data JPA, MySQL e PostgreSQL: entidades, relacionamentos e consultas
-- 🔐 Spring Security com JWT, testes com JUnit e Mockito e Docker
+- 🔐 Spring Security: autenticação por sessão e, na sequência, JWT
+- 🧪 Testes com JUnit e Mockito, e Docker
 - 🤝 Aberto a oportunidades de estágio em desenvolvimento Backend Java
 
 ### 📫 Contato
