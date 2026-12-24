@@ -2,9 +2,9 @@
 
 # Marllon Lorran
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=F89820&center=true&vCenter=true&width=600&lines=Aspiring+Java+Backend+Developer;Java+%C2%B7+Spring+Boot+%C2%B7+Spring+Data+JPA;SQL+%C2%B7+MySQL+%C2%B7+PostgreSQL+%C2%B7+Git+%C2%B7+Docker" alt="Aspiring Java Backend Developer · Java · Spring Boot · Spring Data JPA · SQL · Git" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=F89820&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;Software+Engineering+Student;Java+%C2%B7+Spring+Boot+%C2%B7+Spring+Data+JPA;SQL+%C2%B7+MySQL+%C2%B7+PostgreSQL+%C2%B7+Git+%C2%B7+Docker" alt="Java Backend Developer · Software Engineering Student · Java · Spring Boot · Spring Data JPA · SQL · Git" />
 
-**Aspiring Java Backend Developer** · Software Engineering student at **UNIPÊ** · João Pessoa, Brazil
+**Java Backend Developer** · Software Engineering Student at **UNIPÊ** · João Pessoa, Brazil
 
 <a href="https://www.linkedin.com/in/marllonlran/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:marllonlrann@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
