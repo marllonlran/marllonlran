@@ -2,59 +2,59 @@
 
 # Marllon Lorran
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=F89820&center=true&vCenter=true&width=600&lines=Desenvolvedor+Backend+Java+em+Forma%C3%A7%C3%A3o;Java+%C2%B7+Spring+Boot+%C2%B7+Spring+Data+JPA;SQL+%C2%B7+MySQL+%C2%B7+PostgreSQL+%C2%B7+Git+%C2%B7+Docker" alt="Desenvolvedor Backend Java em Formação · Java · Spring Boot · Spring Data JPA · SQL · Git" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=F89820&center=true&vCenter=true&width=600&lines=Aspiring+Java+Backend+Developer;Java+%C2%B7+Spring+Boot+%C2%B7+Spring+Data+JPA;SQL+%C2%B7+MySQL+%C2%B7+PostgreSQL+%C2%B7+Git+%C2%B7+Docker" alt="Aspiring Java Backend Developer · Java · Spring Boot · Spring Data JPA · SQL · Git" />
 
-**Desenvolvedor Backend Java em Formação** · Estudante de Engenharia de Software na **UNIPÊ** · João Pessoa, PB
+**Aspiring Java Backend Developer** · Software Engineering student at **UNIPÊ** · João Pessoa, Brazil
 
 <a href="https://www.linkedin.com/in/marllonlran/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:marllonlrann@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<a href="https://github.com/marllonlran?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=flat-square&logo=github&logoColor=white" alt="Repositórios" /></a>
+<a href="mailto:marllonlrann@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/marllonlran?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 
 </div>
 
 ---
 
-### 👨‍💻 Sobre mim
+### 👨‍💻 About me
 
-Sou estudante de Engenharia de Software e estou construindo minha carreira em **desenvolvimento Backend com Java**. Meu foco é criar APIs REST com **Spring Boot**, modelar e persistir dados com **Spring Data JPA** e bancos relacionais, e escrever código limpo, testável e bem organizado em camadas.
+I'm a Software Engineering student building my career in **Backend development with Java**. My focus is on creating REST APIs with **Spring Boot**, modeling and persisting data with **Spring Data JPA** and relational databases, and writing clean, testable code organized in layers.
 
-Na faculdade, modelei o banco de dados completo de um sistema de gerenciamento de hotel. Como projeto de estudos, criei o Backend do meu [Formulário de Contato](https://github.com/marllonlran/formulario-contato-faculdade): uma API REST com Spring Boot que valida e salva as mensagens em MySQL, com página de administração protegida por Spring Security. Uso Git e GitHub no dia a dia e registro toda a minha evolução em Java no repositório [estudos-java](https://github.com/marllonlran/estudos-java).
+In college, I modeled the complete database for a hotel management system. As a study project, I built the Backend for my [Contact Form](https://github.com/marllonlran/college-contact-form): a Spring Boot REST API that validates messages and stores them in MySQL, with an admin page protected by Spring Security. I use Git and GitHub daily and track my progress in Java in the [java-studies](https://github.com/marllonlran/java-studies) repository.
 
-### 🛠️ Tecnologias
+### 🛠️ Technologies
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,postgres,docker,git,github,linux,idea&theme=dark" alt="Java, Spring, Maven, MySQL, PostgreSQL, Docker, Git, GitHub, Linux, IntelliJ IDEA" />
 </p>
 
-| Área | Tecnologias |
+| Area | Technologies |
 | :-- | :-- |
-| Linguagem | Java · Programação orientada a objetos (POO) |
-| Frameworks | Spring Boot · Spring Web (APIs REST) · Spring Data JPA · Hibernate · Spring Security |
-| Banco de dados | SQL · MySQL · PostgreSQL · modelagem de dados (brModelo) |
-| Testes e build | JUnit · Mockito · Maven |
-| Ferramentas | Git · GitHub · Docker · Linux · IntelliJ IDEA |
-| Também já usei | HTML · CSS · JavaScript |
+| Language | Java · Object-oriented programming (OOP) |
+| Frameworks | Spring Boot · Spring Web (REST APIs) · Spring Data JPA · Hibernate · Spring Security |
+| Databases | SQL · MySQL · PostgreSQL · data modeling (brModelo) |
+| Testing and build | JUnit · Mockito · Maven |
+| Tools | Git · GitHub · Docker · Linux · IntelliJ IDEA |
+| Also used | HTML · CSS · JavaScript |
 
-### 📂 Projetos
+### 📂 Projects
 
-| Projeto | Descrição | Tecnologias |
+| Project | Description | Technologies |
 | :-- | :-- | :-- |
-| [Formulário de Contato](https://github.com/marllonlran/formulario-contato-faculdade) | Projeto de estudos full stack: página acessível integrada a uma API REST em Spring Boot, com validação no servidor, dados em MySQL, área administrativa com login e testes automatizados · [demonstração](https://marllonlran.github.io/formulario-contato-faculdade/) | Java · Spring Boot · Spring Security · Spring Data JPA · MySQL · JUnit · Docker · HTML · CSS · JavaScript |
-| [Estudos Java](https://github.com/marllonlran/estudos-java) | Trilha de estudos em Backend Java: fundamentos, Spring Boot, APIs REST, Spring Data JPA, testes e Docker, com anotações, exercícios e projetos | Java · Spring Boot · PostgreSQL · Maven |
-| **Banco de dados de um sistema de gerenciamento de hotel** *(acadêmico, em equipe)* | Modelagem completa: diagrama ER, esquema relacional, dicionário de dados e scripts DDL/DML | SQL · PostgreSQL · brModelo |
+| [Contact Form](https://github.com/marllonlran/college-contact-form) | Full stack study project: accessible page integrated with a Spring Boot REST API, with server-side validation, MySQL storage, an admin area with login and automated tests · [live demo](https://marllonlran.github.io/college-contact-form/) | Java · Spring Boot · Spring Security · Spring Data JPA · MySQL · JUnit · Docker · HTML · CSS · JavaScript |
+| [Java Studies](https://github.com/marllonlran/java-studies) | Java Backend learning path: fundamentals, Spring Boot, REST APIs, Spring Data JPA, testing and Docker, with notes, exercises and projects | Java · Spring Boot · PostgreSQL · Maven |
+| **Hotel management system database** *(academic, team project)* | Complete data modeling: ER diagram, relational schema, data dictionary and DDL/DML scripts | SQL · PostgreSQL · brModelo |
 
-🔜 **Próximo projeto:** API REST de gestão hoteleira com Spring Boot, Spring Data JPA, PostgreSQL e autenticação JWT, planejada para a etapa de Backend da minha trilha.
+🔜 **Next project:** hotel management REST API with Spring Boot, Spring Data JPA, PostgreSQL and JWT authentication, planned for the Backend stage of my learning path.
 
-### 📌 Estudando agora
+### 📌 Currently learning
 
-- ☕ Java: orientação a objetos, coleções, exceções e boas práticas
-- 🌱 Spring Boot: APIs REST, arquitetura em camadas, DTOs e Bean Validation
-- 🗄️ Spring Data JPA, MySQL e PostgreSQL: entidades, relacionamentos e consultas
-- 🔐 Spring Security: autenticação por sessão e, na sequência, JWT
-- 🧪 Testes com JUnit e Mockito, e Docker
-- 🤝 Aberto a oportunidades de estágio em desenvolvimento Backend Java
+- ☕ Java: object-oriented programming, collections, exceptions and best practices
+- 🌱 Spring Boot: REST APIs, layered architecture, DTOs and Bean Validation
+- 🗄️ Spring Data JPA, MySQL and PostgreSQL: entities, relationships and queries
+- 🔐 Spring Security: session-based authentication, with JWT up next
+- 🧪 Testing with JUnit and Mockito, plus Docker
+- 🤝 Open to Java Backend internship opportunities
 
-### 📫 Contato
+### 📫 Contact
 
 - LinkedIn: [linkedin.com/in/marllonlran](https://www.linkedin.com/in/marllonlran/)
-- E-mail: marllonlrann@gmail.com
+- Email: marllonlrann@gmail.com
